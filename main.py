@@ -40,3 +40,4 @@ def get_mindmap_data():
     mindmap.json file.
     """
     return mindmap_data
+
