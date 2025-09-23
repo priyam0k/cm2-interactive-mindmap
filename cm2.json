@@ -1,0 +1,699 @@
+{
+  "name": "CM2 Subject: Loss Reserving and Financial Engineering",
+  "children": [
+    {
+      "name": "Study Resources & Support",
+      "children": [
+        {
+          "name": "Required Materials",
+          "children": [
+            {
+              "name": "Formulae and Tables (2nd Edition)",
+              "children": []
+            },
+            {
+              "name": "Up-to-date Syllabus and Core Reading",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "ActEd Products",
+          "children": [
+            {
+              "name": "Learning & Revision",
+              "children": [
+                {
+                  "name": "X Assignments (Written assessments)",
+                  "children": []
+                },
+                {
+                  "name": "Flashcards (Revision aid)",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Exam Preparation",
+              "children": [
+                {
+                  "name": "Paper B Online Resources (PBOR) (Computer-based practice)",
+                  "children": []
+                },
+                {
+                  "name": "Past Examination Questions (Style/Content awareness)",
+                  "children": []
+                },
+                {
+                  "name": "ASET (Actuarial Exam Solutions and Tutorials)",
+                  "children": []
+                },
+                {
+                  "name": "Mock Exams",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Online Classroom (Tutorial units)",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Active Study Techniques",
+          "children": [
+            {
+              "name": "Question everything ('why, how, what for, when?')",
+              "children": []
+            },
+            {
+              "name": "Think of possible examiner questions (Use Syllabus)",
+              "children": []
+            },
+            {
+              "name": "Annotate notes (Ideas and questions)",
+              "children": []
+            },
+            {
+              "name": "Attempt questions/assignments before solutions",
+              "children": []
+            },
+            {
+              "name": "Attempt assignments under exam conditions",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Queries & Feedback",
+          "children": [
+            {
+              "name": "Discussion Forum (www.ActEd.co.uk/forums)",
+              "children": []
+            },
+            {
+              "name": "Check Correction Page (www.ActEd.co.uk/paper_corrections.html)",
+              "children": []
+            },
+            {
+              "name": "Email feedback (CM2@bpp.com)",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Syllabus Topics (Indicative Weightings)",
+      "children": [
+        {
+          "name": "Theories of financial market behaviour (15%)",
+          "children": []
+        },
+        {
+          "name": "Measures of investment risk (15%)",
+          "children": []
+        },
+        {
+          "name": "Stochastic investment return models (10%)",
+          "children": []
+        },
+        {
+          "name": "Asset valuations (20%)",
+          "children": []
+        },
+        {
+          "name": "Liability valuations (20%)",
+          "children": []
+        },
+        {
+          "name": "Option theory (20%)",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Financial Market Theories (Syllabus 1)",
+      "children": [
+        {
+          "name": "Efficient Markets Hypothesis (EMH)",
+          "children": [
+            {
+              "name": "Definition: Price fully reflects available info",
+              "children": []
+            },
+            {
+              "name": "Forms of EMH",
+              "children": [
+                {
+                  "name": "Weak Form (Reflects price history data)",
+                  "children": []
+                },
+                {
+                  "name": "Semi-strong Form (Reflects all public info)",
+                  "children": []
+                },
+                {
+                  "name": "Strong Form (Reflects all info, public or not)",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Implications",
+              "children": [
+                {
+                  "name": "Cannot consistently achieve superior risk-adjusted returns (net of costs)",
+                  "children": []
+                },
+                {
+                  "name": "Suggests passive investment management style (e.g., index tracking)",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Contradictions/Anomalies",
+              "children": [
+                {
+                  "name": "Informational efficiency (Over/Under-reaction to events)",
+                  "children": []
+                },
+                {
+                  "name": "Volatility tests (Shiller: prices more volatile than perfect foresight prices)",
+                  "children": []
+                },
+                {
+                  "name": "Short-run momentum / Medium-run mean-reversion",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Behavioural Finance",
+          "children": [
+            {
+              "name": "Critiques Expected Utility Theory (EUT)",
+              "children": []
+            },
+            {
+              "name": "Prospect Theory (Kahneman & Tversky)",
+              "children": [
+                {
+                  "name": "Decision Phases",
+                  "children": [
+                    {
+                      "name": "Editing/Framing Phase (Appraisal/Ordering)",
+                      "children": []
+                    },
+                    {
+                      "name": "Evaluation Phase (Choosing options)",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "name": "Reference dependence (Utility derived from gains/losses relative to ref point)",
+                  "children": []
+                },
+                {
+                  "name": "Loss aversion (Loss utility > Gain utility)",
+                  "children": []
+                },
+                {
+                  "name": "Risk attitude changes (Averse for gains, seeking for losses)",
+                  "children": []
+                },
+                {
+                  "name": "Diminishing sensitivity to gains/losses",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Heuristics and Biases",
+              "children": [
+                {
+                  "name": "Anchoring and Adjustment (Estimates anchored by initial value)",
+                  "children": []
+                },
+                {
+                  "name": "Representativeness (Comparing situation to similar one)",
+                  "children": []
+                },
+                {
+                  "name": "Availability (Probability assessed by ease of recall)",
+                  "children": []
+                },
+                {
+                  "name": "Overconfidence/Hindsight Bias/Confirmation Bias",
+                  "children": []
+                },
+                {
+                  "name": "Social Influence / Herd Instinct",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Stochastic Dominance",
+          "children": [
+            {
+              "name": "Absolute Dominance (Higher return in all outcomes)",
+              "children": []
+            },
+            {
+              "name": "First-order Dominance",
+              "children": []
+            },
+            {
+              "name": "Second-order Dominance",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Risk Measures & Utility Functions (Syllabus 2)",
+      "children": [
+        {
+          "name": "Measures of Investment Risk",
+          "children": [
+            {
+              "name": "Variance of return (Penalizes gains and losses)",
+              "children": []
+            },
+            {
+              "name": "Downside semi-variance of return (Ignores upside risk)",
+              "children": []
+            },
+            {
+              "name": "Shortfall probabilities (Below certain level L)",
+              "children": []
+            },
+            {
+              "name": "Value at Risk (VaR) / Tail VaR",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Utility Theory",
+          "children": [
+            {
+              "name": "Expected Utility Theorem (Maximizing E[U(w)])",
+              "children": []
+            },
+            {
+              "name": "Assumptions (Non-satiation, Risk-aversion)",
+              "children": []
+            },
+            {
+              "name": "Risk Aversion (U''(w) < 0, concave function)",
+              "children": []
+            },
+            {
+              "name": "Risk Aversion Measures",
+              "children": [
+                {
+                  "name": "Absolute Risk Aversion (ARA)",
+                  "children": []
+                },
+                {
+                  "name": "Relative Risk Aversion (RRA)",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "State-Dependent Utility (Discontinuous change in state)",
+              "children": []
+            },
+            {
+              "name": "Construction/Calibration (Using certainty equivalents of gambles)",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stochastic Investment Return Models (Syllabus 3)",
+      "children": [
+        {
+          "name": "Deterministic Model (Single output, requires conservative basis)",
+          "children": []
+        },
+        {
+          "name": "Stochastic Model (Distribution of returns, accounts for uncertainty)",
+          "children": [
+            {
+              "name": "Fixed Rate Model (Rate fixed throughout duration)",
+              "children": []
+            },
+            {
+              "name": "Varying Rate Model (Independent/Identically Distributed rates)",
+              "children": [
+                {
+                  "name": "Lognormal Distribution (for 1+i factor)",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Asset Valuations (Syllabus 4)",
+      "children": [
+        {
+          "name": "Factor Models (Multifactor)",
+          "children": [
+            {
+              "name": "Macroeconomic Models (Uses observable economic time series)",
+              "children": []
+            },
+            {
+              "name": "Fundamental Factor Models (Uses company-specific factors e.g. P/E)",
+              "children": []
+            },
+            {
+              "name": "Statistical Factor Models (Factors derived from data, lack economic interpretation)",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Single-Index Model (Market Model)",
+          "children": [
+            {
+              "name": "Expresses return R_i by R_i = alpha_i + beta_i * R_M + epsilon_i",
+              "children": []
+            },
+            {
+              "name": "Total Risk = Systematic Risk + Specific Risk",
+              "children": []
+            },
+            {
+              "name": "Systematic Risk (Non-diversifiable/Market Risk)",
+              "children": []
+            },
+            {
+              "name": "Specific Risk (Diversifiable/Residual Risk)",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Portfolio Theory (Mean-Variance)",
+          "children": [
+            {
+              "name": "Assumptions (Risk/Return focus, Non-satiation, Risk-averse)",
+              "children": []
+            },
+            {
+              "name": "Efficient Frontier (Set of efficient portfolios)",
+              "children": []
+            },
+            {
+              "name": "Optimal Portfolio (Tangent point of Indifference Curve and Efficient Frontier)",
+              "children": []
+            },
+            {
+              "name": "Diversification (Reduces portfolio variance, eliminates specific risk)",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Capital Asset Pricing Model (CAPM)",
+          "children": [
+            {
+              "name": "Extra Assumptions (Same horizon, risk-free borrowing/lending, perfect markets)",
+              "children": []
+            },
+            {
+              "name": "Separation Theorem (Optimal risky asset portfolio is Market Portfolio M)",
+              "children": []
+            },
+            {
+              "name": "Capital Market Line (CML) (For efficient portfolios, E[R_P] vs sigma_P)",
+              "children": []
+            },
+            {
+              "name": "Security Market Line (SML) (For all assets/portfolios, E[R_P] vs Beta_P)",
+              "children": []
+            },
+            {
+              "name": "Beta (Measure of systematic risk)",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Continuous-Time Stochastic Models",
+          "children": [
+            {
+              "name": "Brownian Motion / Wiener Process (Random walk, continuous paths)",
+              "children": []
+            },
+            {
+              "name": "Martingales (Process without drift)",
+              "children": []
+            },
+            {
+              "name": "Ito's Lemma (For stochastic calculus)",
+              "children": []
+            },
+            {
+              "name": "Geometric Brownian Motion (Asset prices, log prices are Brownian motion with drift)",
+              "children": []
+            },
+            {
+              "name": "Lognormal Model (Inconsistent with mean-reversion/momentum, volatility may not be constant)",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Term Structure Models (Interest Rates)",
+          "children": [
+            {
+              "name": "Zero/Spot Rate (Implied by market prices)",
+              "children": []
+            },
+            {
+              "name": "Yield Curve (Yield vs Maturity)",
+              "children": []
+            },
+            {
+              "name": "Forward Rates (Implied future rates)",
+              "children": []
+            },
+            {
+              "name": "Short Rate (Instantaneous rate r(t))",
+              "children": []
+            },
+            {
+              "name": "One-Factor Models (Single source of randomness)",
+              "children": [
+                {
+                  "name": "Vasicek Model (Mean-reverting, rates can be negative)",
+                  "children": []
+                },
+                {
+                  "name": "Cox-Ingersoll-Ross (CIR) Model (Mean-reverting, rates positive)",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Desirable Features (Arbitrage-free, Positive rates, Mean-reverting)",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Credit Risk Models",
+          "children": [
+            {
+              "name": "Credit Event (Triggers bond default)",
+              "children": []
+            },
+            {
+              "name": "Recovery Rate (Fraction recovered post-default)",
+              "children": []
+            },
+            {
+              "name": "Merton Model (Structural, Equity as Call Option on Assets)",
+              "children": []
+            },
+            {
+              "name": "Reduced-Form/Intensity-Based Models",
+              "children": [
+                {
+                  "name": "Two-State Model (No default N, Default D)",
+                  "children": []
+                },
+                {
+                  "name": "Jarrow-Lando-Turnbull (Multi-state generalization)",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Liability Valuations (Syllabus 5)",
+      "children": [
+        {
+          "name": "Ruin Theory (Risk Management)",
+          "children": [
+            {
+              "name": "Surplus Process (U(t) = U(0) + Premium - Aggregate Claims)",
+              "children": []
+            },
+            {
+              "name": "Aggregate Claim Process (Compound Poisson Process)",
+              "children": []
+            },
+            {
+              "name": "Probability of Ruin (Ultimate or Finite time)",
+              "children": []
+            },
+            {
+              "name": "Adjustment Coefficient (R)",
+              "children": [
+                {
+                  "name": "Measure of security (Higher R = Reduced Ruin Probability)",
+                  "children": []
+                },
+                {
+                  "name": "Defined implicitly by M_X(R) = 1 + (c-lambda*m_1)/(lambda*m_1) * R",
+                  "children": []
+                },
+                {
+                  "name": "Impact of Reinsurance (Affects net premium rate c_net and claim size MGF M_Y(r))",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Run-off Triangles (General Insurance)",
+          "children": [
+            {
+              "name": "Development Factor (Projects cumulative claims forward)",
+              "children": []
+            },
+            {
+              "name": "Basic Chain Ladder Method (Projects future cumulative claims)",
+              "children": []
+            },
+            {
+              "name": "Inflation-Adjusted Chain Ladder Method",
+              "children": []
+            },
+            {
+              "name": "Average Cost Per Claim Method (ACPC)",
+              "children": []
+            },
+            {
+              "name": "Bornhuetter-Ferguson Method (Combines loss ratio estimate with projection)",
+              "children": []
+            },
+            {
+              "name": "Statistical Models (Underpinning assumptions)",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Option Theory (Syllabus 6)",
+      "children": [
+        {
+          "name": "Arbitrage (Risk-less profit, violates 'law of one price')",
+          "children": []
+        },
+        {
+          "name": "Forward Contract Pricing (Based on no-arbitrage, adjusts for income/interest)",
+          "children": []
+        },
+        {
+          "name": "Option Bounds (Upper and Lower bounds, non-model dependent)",
+          "children": []
+        },
+        {
+          "name": "Put-Call Parity (Relationship between European Call and Put prices)",
+          "children": []
+        },
+        {
+          "name": "Pricing Models",
+          "children": [
+            {
+              "name": "Binomial Model (Discrete time, no-arbitrage replication, risk-neutral valuation)",
+              "children": []
+            },
+            {
+              "name": "Black-Scholes / Garman-Kohlhagen (Continuous time, uses geometric Brownian motion SDE)",
+              "children": []
+            },
+            {
+              "name": "PDE Approach (Risk-free portfolio, Ito's Lemma)",
+              "children": []
+            },
+            {
+              "name": "Martingale Approach (5-Step Method, uses Risk-Neutral Measure Q)",
+              "children": []
+            },
+            {
+              "name": "State Price Deflator (Equivalence to Risk-Neutral Pricing)",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "The Greeks (Risk Management)",
+          "children": [
+            {
+              "name": "Delta (Change in derivative price with share price, hedging tool)",
+              "children": []
+            },
+            {
+              "name": "Gamma (Change in Delta with share price, measures curvature)",
+              "children": []
+            },
+            {
+              "name": "Theta (Change in derivative price with time)",
+              "children": []
+            },
+            {
+              "name": "Vega (Change in derivative price with volatility)",
+              "children": []
+            },
+            {
+              "name": "Rho (Change in derivative price with risk-free rate)",
+              "children": []
+            },
+            {
+              "name": "Lambda (Change in derivative price with dividend rate)",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
