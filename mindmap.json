@@ -361,6 +361,14 @@
               "name": "Varying Rate Model (Independent/Identically Distributed rates)",
               "children": [
                 {
+                  "name": "Mean/Variance of Accumulated Amount (Single Premium)",
+                  "children": []
+                },
+                {
+                  "name": "Recursive relationships (Annual Premium)",
+                  "children": []
+                },
+                {
                   "name": "Lognormal Distribution (for 1+i factor)",
                   "children": []
                 }
@@ -697,3 +705,4 @@
     }
   ]
 }
+
